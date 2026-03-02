@@ -1,0 +1,1 @@
+console.log("Sistema Terminal de Transporte cargado correctamente.");
